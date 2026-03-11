@@ -1,0 +1,16 @@
+# Sensitive - never commit
+.env
+*.env.local
+
+# Temp/cache
+temp_downloads/
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/

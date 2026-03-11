@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crul-youtube"
+version = "1.0.0"
+description = "YouTube downloader with CLI and Telegram bot"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "yt-dlp>=2024.1.0",
+    "python-telegram-bot>=21.0",
+]
+
+[project.scripts]
+crul-youtube = "crul_youtube.presentation.cli:run"
+crul-telegram = "crul_youtube.presentation.telegram_bot:run"
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
